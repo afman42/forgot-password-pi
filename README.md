@@ -6,7 +6,7 @@
 
 One-line excuse for forgetting your password again, written to `/output/entry.txt` by a deterministic stdlib-only Python program.
 
-> I reset it every 90 days per policy, but the Post-it with the new one now labels my late grandfather's woodworking drawings.
+> I rotate my password every 90 days; the Post-it with the fresh one now labels my late grandfather's woodworking drawings.
 
 ## Run it
 
