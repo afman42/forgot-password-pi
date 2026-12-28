@@ -1,6 +1,6 @@
 import os
 
-LINE = "I reset it every 90 days per policy, but the Post-it with the new one now labels my late grandfather's woodworking drawings."
+LINE = "I rotate my password every 90 days; the Post-it with the fresh one now labels my late grandfather's woodworking drawings."
 
 
 def write_entry(path):
